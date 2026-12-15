@@ -19,4 +19,6 @@ return [
     'demo' => 'Demo',
     'demo' => 'Demo',
     'demo' => 'Demo',
+    'welcome_panel' => 'Olá, :name! Seja muito bem-vindo ao seu painel.',
+    'affiliate_name' => 'Afiliado',
 ];

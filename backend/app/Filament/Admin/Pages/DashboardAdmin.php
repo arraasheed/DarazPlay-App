@@ -38,7 +38,7 @@ class DashboardAdmin extends \Filament\Pages\Dashboard
             $roleName = 'Afiliado';
         }
 
-        return "Olá, $roleName! Seja muito bem-vindo ao seu painel.";
+        return __('base.welcome_panel', ['name' => $roleName]);
     }
 
     /**

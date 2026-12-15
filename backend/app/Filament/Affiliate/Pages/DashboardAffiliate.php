@@ -25,7 +25,7 @@ class DashboardAffiliate extends \Filament\Pages\Dashboard
      */
     public function getSubheading(): string| null|\Illuminate\Contracts\Support\Htmlable
     {
-        return "Olá, Afiliado! Seja muito bem-vindo ao seu painel.";
+        return __('base.welcome_panel', ['name' => __('base.affiliate_name')]);
     }
 
     /**
