@@ -1,0 +1,63 @@
+{
+  "files": 142,
+  "totalBytes": 6351801,
+  "main": "main.e26385a699808f4e.js",
+  "runtime": "runtime.aa33886d2b5ab552.js",
+  "chunkCount": 139,
+  "chunkFilesDownloaded": 142,
+  "top": [
+    {
+      "f": "main.e26385a699808f4e.js",
+      "b": 1790745
+    },
+    {
+      "f": "9480.8c56d36fd4d961d9.js",
+      "b": 469628
+    },
+    {
+      "f": "8506.04055134b7bf84f8.js",
+      "b": 386341
+    },
+    {
+      "f": "4730.5baf982c48b80477.js",
+      "b": 298307
+    },
+    {
+      "f": "3804.07f6a4ce526f11e1.js",
+      "b": 185923
+    },
+    {
+      "f": "4502.eeecee40693a0f4b.js",
+      "b": 140383
+    },
+    {
+      "f": "730.19b9a02cdd5a8c9b.js",
+      "b": 129359
+    },
+    {
+      "f": "5335.e05a5667bb480913.js",
+      "b": 106498
+    },
+    {
+      "f": "1621.670f43b475db3f1f.js",
+      "b": 104532
+    },
+    {
+      "f": "5625.c34cf9e15dc5402d.js",
+      "b": 101817
+    },
+    {
+      "f": "3660.790c0f00ecc15cfc.js",
+      "b": 96010
+    },
+    {
+      "f": "2544.dc9054e8acb60b21.js",
+      "b": 78622
+    }
+  ],
+  "angularVersion": "21.2.9",
+  "standaloneSignals": true,
+  "hydration": false,
+  "pwa": true,
+  "cssVarsReferencedInJs": 284
+}

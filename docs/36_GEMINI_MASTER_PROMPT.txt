@@ -1,0 +1,101 @@
+MASTER PROMPT — DarazPlay-class white-label casino/sportsbook platform
+======================================================================
+Paste this whole prompt into Gemini AI Studio (or any code model) together
+with the files listed under "ATTACH FIRST". Build the project exactly as
+specified. Do not redesign, do not invent components, do not restyle.
+
+ATTACH FIRST (in this order)
+------------------------------
+1. 30_ARTIFACT_TRUTH.md      — what the real artifacts are (Angular 21.2.9 SSR
+                                bundle, CSS files, asset mirror, fixtures).
+2. 31_RUNTIME_MAP.md         — how the app boots, chunk map, interceptors.
+3. 32_API_CONTRACT.md        — every /api/bt/v1 endpoint shape (success
+                                envelope, status codes, request bodies).
+4. 33_DOM_CSS_CONTRACT.md    — 26 mcd-* components, rem scale, geometry,
+                                CSS-variable theming (32 brand primitives).
+5. 34_BRAND_SWITCH.md        — how one codebase serves 12+ brands.
+6. 35_BUILD_ORDER.md         — 10 build phases with exit gates. Follow it.
+7. 37_FIDELITY_CHECKLIST.md  — measurable acceptance gates.
+8. 38_AUTH_SESSION.md        — login/token/guard contract (demo + production).
+Also attach: _audit/*.json (bundle/css/dom/api/i18n/assets/geometry/brands)
+and mirror/capture/manifest.json + a few fixture bodies as ground truth.
+
+PRODUCT
+-------
+One white-label betting platform engine (DarazPlay is the reference brand):
+Angular 21.2.9, standalone components, SSR + hydration, PWA, Transloco i18n
+(bn/en captured, 2330 keys), CSS-variable theming. Backend: Laravel 10
+("viperpro" base) exposing the /api/bt/v1 + /api/bt/v2_1 contract described
+in 32_API_CONTRACT.md. The same build serves 12+ brands (Khelaghor88,
+BetVisa, JeetWin, Crickex, MostPlay, JeetBangla, HeyBaji, SBJ66, Superbaji,
+KV8, BDVegas, CPC88) by swapping: brand tokens, logo/banner assets, CDN
+prefix, site-setting payload. DOM classes and component names are IDENTICAL
+across brands — never fork the UI per brand.
+
+NON-NEGOTIABLE ARCHITECTURE FACTS
+---------------------------------
+- Angular 21.2.9, ng-app-id "serverApp", SSR document + client hydration.
+- Rem scale: html font-size 3.75px (formula: viewport/510 capped), base 16px
+  design space. All component CSS uses rem from the two real stylesheets
+  (styles-desktop.css / styles-mobile.css) — regenerate CSS from the
+  component contracts in 33, values in _audit/css.json.
+- Geometry: left rail 63px (mini) / expanded, content max-width 1200px,
+  header 61px, announcement bar 30px. See _audit/geometry.json.
+- 26 mcd-* components (list in 33). Lazy route chunks per feature module.
+  Full route enum (194 entries: key, routingPath, link) is reproduced in
+  the harvest notes — guest routes: home, promotion, winner-board,
+  app-download, casino/slot/sports category pages; member routes under
+  /member/* (wallet, deposit/withdrawal/transfer, transaction-records,
+  betting-records, inbox, my-bonuses, my-rewards, daily-streak-challenge,
+  real-time-bonus, turnover, referral, vip-*, voucher, new-profile-info,
+  change-password, change-pin-code, set-pin-code, verify-*).
+- Member pages open as popup-outlet dialogs over the current page
+  (path "member", canActivateChild auth guard, isOpenInDialog) — replicate
+  this: the shell route tree clones member routes into outlet "popup".
+- API: base /api/bt/v1 (+ /api/bt/v2_1 for login/register). Success envelope
+  {"status":"000000","message":"সফল","messageKey":"fs.api.response.success",
+  "data":...}. Unknown route on the real server: HTTP 200
+  {"status":"500","error":"... not found"}. Token: localStorage keys
+  accessToken / refreshToken / accessTokenExp; header
+  "Authorization: Bearer <jwt>"; JWT payload {ty,un,exp,iat,uc};
+  refresh 5 minutes before exp via POST /api/bt/v1/user/refreshToken.
+  MUST_BE_LOGIN status clears token and drops to guest.
+- Auth guard: canActivateChild on "member" — if authState.isLogin false,
+  call checkLogin() (GET /api/bt/v1/user/getPlayerInfo?getIntercomInfo=true),
+  success → allow, else redirect /login?returnUrl=<url>. Login page is the
+  real popup login (POST /api/bt/v2_1/user/login); its response data IS the
+  accountInfo object and also carries accessToken+refreshToken fields
+  (setToken(data)). See 38_AUTH_SESSION.md.
+- i18n keys are ui.* Transloco keys; ship bn.json + en.json from the mirror
+  verbatim. Language/currency: currencyTypeId 8 = BDT, languageTypeId 8 = bn
+  for the reference brand; mapping comes from getCurrencyMapping.
+- Assets: 458 mirrored files under mirror/site (see _audit/assets.json).
+  Logos, provider icons, game banners referenced by fixture payloads must
+  resolve locally; the demo server proves zero broken images.
+
+DELIVERABLES (in order, per 35_BUILD_ORDER.md gates)
+----------------------------------------------------
+Phase 1: Angular workspace, SSR+PWA shell, Transloco bn/en, rem scaling.
+Phase 2: Theming service (32 primitives, dark/light), brand config loader.
+Phase 3: API layer — typed services per endpoint group in 32, interceptors
+         (auth bearer, language/currency params, MUST_BE_LOGIN handling,
+         getIntercomInfo injection, cache-busting for isLogin variants).
+Phase 4: Guest layout (desktop rail + mobile bottom bar), home, category
+         pages, promotion, winner-board, app-download.
+Phase 5: Auth — login/register popup pages, guards, token store, refresh.
+Phase 6: Member pages (wallet/deposit/withdraw flows, records, inbox,
+         bonuses, missions, VIP, referral, profile/verify).
+Phase 7: Game launch (getGameUrl/getTrailGameUrl iframe handoff).
+Phase 8: Laravel 10 API implementing the 32 contract (envelope, statuses).
+Phase 9: Brand switch verification for all 12 brands (34_BRAND_SWITCH.md).
+Phase 10: Fidelity pass against 37_FIDELITY_CHECKLIST.md — every gate green.
+
+RULES
+-----
+- Reuse the captured fixture bodies in mirror/capture/api as contract
+  examples for response classes; do not fabricate field names.
+- Every visual measurement must match _audit/geometry.json and the
+  reference screenshots in ../shots/.
+- If a doc and your instinct disagree, the doc (which was measured from
+  the live artifact) wins. State any deviation explicitly in one line.
+- No placeholders in delivered code. Each phase ends with its gate run.

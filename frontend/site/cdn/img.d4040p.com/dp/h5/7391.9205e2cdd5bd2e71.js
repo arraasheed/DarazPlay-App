@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkh5_dp=self.webpackChunkh5_dp||[]).push([[7391],{37391(_,p,e){e.d(p,{OpenGameComponent:()=>n.G});var n=e(40729)}}]);

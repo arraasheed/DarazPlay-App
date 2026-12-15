@@ -1,0 +1,92 @@
+{
+  "files": 458,
+  "bytes": 7680690,
+  "byExt": {
+    ".webm": {
+      "count": 3,
+      "bytes": 162747
+    },
+    ".png": {
+      "count": 169,
+      "bytes": 1585719
+    },
+    ".svg": {
+      "count": 155,
+      "bytes": 470967
+    },
+    ".jpg": {
+      "count": 76,
+      "bytes": 4735990
+    },
+    ".webp": {
+      "count": 54,
+      "bytes": 696880
+    },
+    ".js": {
+      "count": 1,
+      "bytes": 28387
+    }
+  },
+  "largest": [
+    {
+      "rel": "images/referral-program/referral-program-banner.png",
+      "bytes": 674157
+    },
+    {
+      "rel": "images/promotion-layout/member-menu-bg.webp",
+      "bytes": 234892
+    },
+    {
+      "rel": "shared/my-rewards/my-rewards-prizes.webp",
+      "bytes": 161618
+    },
+    {
+      "rel": "images/animation/loader.png",
+      "bytes": 92001
+    },
+    {
+      "rel": "images/game-provider-default/provider-jdb.jpg",
+      "bytes": 89909
+    },
+    {
+      "rel": "images/game-provider-default/provider-awcmyesbingo.jpg",
+      "bytes": 89754
+    },
+    {
+      "rel": "images/game-provider-default/provider-xtreemplaystar.jpg",
+      "bytes": 88728
+    },
+    {
+      "rel": "images/game-provider-default/provider-ps.jpg",
+      "bytes": 88339
+    },
+    {
+      "rel": "images/game-provider-default/provider-netent.jpg",
+      "bytes": 85332
+    },
+    {
+      "rel": "images/game-provider-default/provider-playngo.jpg",
+      "bytes": 84174
+    },
+    {
+      "rel": "images/game-provider-default/provider-xtreemplayngo.jpg",
+      "bytes": 84081
+    },
+    {
+      "rel": "images/game-provider-default/provider-xtreemhabanero.jpg",
+      "bytes": 82590
+    },
+    {
+      "rel": "images/game-provider-default/provider-awcmrt.jpg",
+      "bytes": 80746
+    },
+    {
+      "rel": "images/game-provider-default/provider-worldmatch.jpg",
+      "bytes": 80443
+    },
+    {
+      "rel": "images/game-provider-default/provider-awcmfc.jpg",
+      "bytes": 79836
+    }
+  ]
+}

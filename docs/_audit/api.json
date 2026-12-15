@@ -1,0 +1,274 @@
+{
+  "count": 12,
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/setting/getCurrencyMapping",
+      "bytes": 860,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "currencyMapping",
+          "accessCurrencyTypeId",
+          "accessCountryTypeId"
+        ],
+        "arrayLens": {
+          "currencyMapping": 2
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/setting/changeCurrencyLang",
+      "bytes": 67,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "error"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "status",
+          "error"
+        ],
+        "arrayLens": {}
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/message/getMessageByTypes",
+      "bytes": 1407274,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "array",
+        "dataKeys": [],
+        "arrayLens": {
+          "root": 69
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/setting/getSiteSetting",
+      "bytes": 92164,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "amountPlaceholder",
+          "defaultBonusTemplateId",
+          "csLiveChatLink",
+          "isBonusWallet",
+          "isEnableFriendRefer",
+          "isEnableEmbedGame",
+          "isAllowDuplicatePlayerInfo",
+          "isNativeApp",
+          "enableCSTool",
+          "enablePinVerification",
+          "isVerifyDocument",
+          "isVerifyBank",
+          "isVerifyCryptocurrency",
+          "isVerifyEWallet"
+        ],
+        "arrayLens": {
+          "enableRegisterAndLoginType": 1,
+          "enableVerifyDocumentTypes": 11,
+          "vendorList": 66,
+          "gameOpenWindowSetting": 1,
+          "pageSeoData": 32,
+          "trackingEventSetting": 4
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/message/getSocialMedia",
+      "bytes": 790,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "array",
+        "dataKeys": [],
+        "arrayLens": {
+          "root": 5
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/provider/getWebsiteCategory",
+      "bytes": 103254,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "0",
+          "1"
+        ],
+        "arrayLens": {
+          "0": 9,
+          "1": 9
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/setting/getCustomerService",
+      "bytes": 370,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "array",
+        "dataKeys": [],
+        "arrayLens": {
+          "root": 1
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/api/bt/v1/message/getFeaturedGames",
+      "bytes": 3593,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "featuredGameList"
+        ],
+        "arrayLens": {
+          "featuredGameList": 1
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/bt/v1/message/getPromotionCategories",
+      "bytes": 293,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "promotionCategories",
+          "allLang",
+          "welcomeOfferLang"
+        ],
+        "arrayLens": {
+          "promotionCategories": 11
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/bt/v1/ranking/getWinnerBoard",
+      "bytes": 2579,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "winnerBoardList",
+          "detail"
+        ],
+        "arrayLens": {
+          "winnerBoardList": 1
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/bt/v1/message/getPromotionListByCategories",
+      "bytes": 386141,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [
+          "pageInfo",
+          "records"
+        ],
+        "arrayLens": {
+          "records": 10
+        }
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/bt/v1/setting/changeCurrencyLang",
+      "bytes": 90,
+      "status": 200,
+      "shape": {
+        "topKeys": [
+          "status",
+          "message",
+          "messageKey",
+          "data"
+        ],
+        "dataType": "object",
+        "dataKeys": [],
+        "arrayLens": {}
+      }
+    }
+  ],
+  "i18n": {
+    "url": "https://img.d4040p.com/dp/h5/assets/i18n/bn.json?v=1796779142484",
+    "bytes": 209871
+  }
+}

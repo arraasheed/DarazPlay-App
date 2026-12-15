@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="43px" height="43px" viewBox="0 0 43 43" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ll3</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#C5B569" offset="0%"></stop>
+            <stop stop-color="#A88741" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-2" cx="17.5" cy="17.5" r="17.5"></circle>
+        <filter x="-20.0%" y="-14.3%" width="140.0%" height="140.0%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.207249781 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#E2DAB5" offset="99.9125874%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ll3" transform="translate(4.000000, 2.000000)">
+            <g id="Oval">
+                <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                <use fill="url(#linearGradient-1)" fill-rule="evenodd" xlink:href="#path-2"></use>
+            </g>
+            <g id="Combined-Shape-3" transform="translate(7.000000, 7.000000)" fill="url(#linearGradient-4)">
+                <path d="M10.5098346,11.7961842 L14.6879272,20.3111884 L6.3309147,20.3111884 L10.5098346,11.7961842 Z M0,6.85096358 L9.36617372,10.3722743 L4.99534779,19.2793624 L0,6.85096358 Z M21.02,6.85054999 L16.0246522,19.2789488 L11.6538263,10.3718607 L21.02,6.85054999 Z M11.336685,0 L20.5092983,5.27493507 L11.336685,8.72345386 L11.336685,0 Z M9.68248784,0 L9.68248784,8.72345386 L0.510701727,5.27493507 L9.68248784,0 Z" id="Combined-Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

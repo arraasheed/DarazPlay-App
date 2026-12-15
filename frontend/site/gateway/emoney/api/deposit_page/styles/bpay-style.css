@@ -1,0 +1,215 @@
+.main-container{
+    width:100%;
+	margin:auto;
+	min-height: 100vh;
+	border-left:1px solid #000;
+	border-right:1px solid #000;
+    position: relative;
+}
+
+.bpay-container{
+    min-height: 100vh;
+	background-color:#E0E4E7;
+    padding:0px;
+    font-family: 'Roboto', sans-serif;
+    color:#333;
+}
+
+.bpay-container .background-top{
+    position: absolute;
+    top:0px;
+    left:0px;
+    right:0px;
+    height:200px;
+    background-color:#006A4E;
+}
+
+.bpay-container .bpay-timer{
+    position: absolute;
+    top:0px;
+    left:0px;
+    right:0px;
+    height:100px;
+    padding:15px;
+    color:#fff;
+}
+
+.bpay-container .bpay-timer .bpay-timer-title{
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.bpay-container .bpay-timer .bpay-timer-count{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.bpay-container .bpay-timer .bpay-timer-subtitle{
+    font-size: 15px;
+    text-align: center;
+}
+
+.bpay-container .bpay-body{
+    position: absolute;
+    top:110px;
+    left:15px;
+    right:15px;
+    bottom:15px;
+    padding:15px;
+    background-color:#fff;
+    border-radius:10px;
+}
+
+.bpay-body .bpay-body-logo{
+    text-align: center;
+}
+.bpay-body .bpay-body-logo img{
+    height: 120px;
+}
+
+.bpay-body .bpay-body-label{
+    font-size: 14px;
+    color:#000;
+    width:100%;
+    max-width: 600px;
+    text-align: center;
+    margin: auto;
+    margin-top:10px;
+}
+
+.bpay-body .bpay-body-table{
+    width: 100%;
+    max-width: 600px;
+    margin: auto;
+    margin-top:10px;
+}
+
+.bpay-body .bpay-body-table table{
+    width:100%;
+    border-collapse: collapse;
+}
+
+.bpay-body .bpay-body-table table td{
+    padding:5px 10px;
+}
+
+.bpay-body .bpay-body-table table td.width-40{
+    width:40%;
+}
+
+.bpay-body .bpay-body-table table td.width-50px{
+    width:50px;
+}
+
+.bpay-body .bpay-body-table table td.td-value{
+    color:#006A4E;
+}
+
+.bpay-body .bpay-body-table table td.td-input input{
+    padding:5px;
+    border:1px solid #444;
+    background-color: #f2f2f2;
+    width:100%;
+    max-width:200px;
+    border-radius:5px;
+}
+
+.bpay-body .bpay-body-button{
+    margin-top:20px;
+    text-align: center;
+}
+
+.bpay-body .bpay-body-button button{
+    color:#fff;
+    padding:10px;
+    width:100%;
+    max-width: 300px;
+    background-color:#006A4E;
+    border-radius:10px;
+    border:0px;
+}
+
+
+.bpay-body .bpay-body-logo2{
+    position: absolute;
+    bottom:15px;
+    left:0px;
+    right:0px;
+    text-align: center;
+}
+
+.bpay-body .bpay-body-logo2 img{
+    height: 20px;
+}
+
+
+.bpay-success-container{
+    position:absolute;
+    top:0px;
+    left:0px;
+    right:0px;
+    bottom:0px;
+
+    background-color:#006A4E;
+    color:#fff;
+    padding-top:160px;
+    z-index: 100;
+}
+
+.bpay-success-container .bpay-mid-section{
+    position: absolute;
+    text-align: center;
+    top:35%;
+    left:50%;
+    transform: translate(-50%, -50%);
+}
+
+.bpay-success-container .bpay-mid-section img.bpay-icon{
+    width:120px;
+    height:120px;
+    margin-bottom:45px;
+}
+
+.bpay-success-container .bpay-mid-section .title-status{
+    font-size: 20px;
+    margin-bottom:8px;
+    text-align: center;
+}
+.bpay-success-container .bpay-mid-section .content-status{
+    display: inline-block;
+    max-width: 500px;
+    width: 90%;
+    margin: auto;
+    font-size: 15px;
+    text-align: center;
+    margin-bottom:40px;
+}
+.bpay-success-container .bpay-mid-section .btn-close-container{
+    text-align: center;
+    width:100%;
+}
+
+.bpay-success-container .bpay-mid-section .btn-close-container button.btn-close{
+    width:100%;
+    max-width: 300px;
+    background-color: #fff;
+    border: 0px;
+    color:#006A4E;
+    padding:5px;
+    font-size: 17px;
+    border-radius: 10px;
+}
+
+.bpay-success-container .bpay-success-logo-container{
+    text-align: center;
+    position: absolute;
+    bottom:120px;
+    left:0px;
+    right:0px;
+}
+
+.bpay-success-container .bpay-success-logo-container .bpay-logo-white{
+    height:24px;
+}

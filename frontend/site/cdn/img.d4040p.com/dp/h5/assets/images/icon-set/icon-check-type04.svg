@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="15px" height="15px" viewBox="0 0 15 15" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-check-type04</title>
+    <g id="icon-set最新整理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="images/h5/icon-set" transform="translate(-226.000000, -94.000000)" fill="#FFFFFF" fill-rule="nonzero">
+            <g id="icon-check-type04" transform="translate(226.000000, 94.000000)">
+                <path d="M7.5,0 C3.4,0 0,3.4 0,7.5 C0,11.6 3.4,15 7.5,15 C11.6,15 15,11.6 15,7.5 C15,3.4 11.6,0 7.5,0 Z M12.2,5.9 L6.6,11.5 C6.4,11.7 6.1,11.7 5.9,11.5 L2.8,8.3 C2.6,8.1 2.6,7.8 2.8,7.6 L3.5,7 C3.6,6.9 3.7,6.9 3.8,6.9 C3.9,6.9 4.1,6.9 4.2,7 L6.3,9.1 L10.8,4.6 C10.9,4.5 11,4.5 11.1,4.5 C11.2,4.5 11.4,4.6 11.4,4.6 L12.1,5.3 C12.4,5.4 12.4,5.7 12.2,5.9 Z" id="Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>

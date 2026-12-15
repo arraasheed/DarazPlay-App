@@ -1,0 +1,1 @@
+{"status":"000000","message":"Success","messageKey":"fs.api.response.success","data":{"bankList":[{"id":16,"fullName":"Bank Statement","imagePath":""}],"isOtpLimitReached":false,"isOtpRequiredForAddAccount":false,"isSimpleMode":false,"hasPhoneNumber":true,"phoneNumber":"880-*****39725","sendCallingCode":"880","sendPhoneNumber":"1994339725","accountBanks":[]}}

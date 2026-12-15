@@ -1,0 +1,1 @@
+{"status":"000000","message":"সফল","messageKey":"fs.api.response.success","data":{"depositAmount":2000,"turnoverAmount":6000,"withinDays":15,"turnoverMultiplier":10.00,"bonus":700.00,"bonusForFriend":350,"bonusForReferrer":350,"personalInfoTypeIds":[],"contactTypeIds":[1,2],"documentTypeIds":[],"friendCount":0,"friendCompleteCount":0}}

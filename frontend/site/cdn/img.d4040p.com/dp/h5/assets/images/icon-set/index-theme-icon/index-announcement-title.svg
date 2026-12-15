@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>index-announcement-title</title>
+    <g id="icon-set最新整理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" font-family="PingFangTC-Regular, PingFang TC" font-size="14" font-weight="normal">
+        <g id="images/h5/icon-set/index-theme-icon" transform="translate(-84.000000, -139.000000)" fill="#ED1F23" fill-rule="nonzero">
+            <g id="index-announcement-title" transform="translate(84.000000, 139.000000)">
+                <text id="消息">
+                    <tspan x="6" y="35">消息</tspan>
+                </text>
+                <text id="最新">
+                    <tspan x="6" y="15">最新</tspan>
+                </text>
+            </g>
+        </g>
+    </g>
+</svg>

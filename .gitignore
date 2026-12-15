@@ -1,0 +1,17 @@
+backend/vendor/
+backend/.env
+**/node_modules/
+*.log
+
+backend/public/storage
+backend/storage/*.key
+.DS_Store
+
+backend/storage/framework/cache/data/*
+backend/storage/framework/sessions/*
+backend/storage/framework/views/*
+backend/storage/logs/*
+!backend/storage/framework/cache/data/.gitignore
+!backend/storage/framework/sessions/.gitignore
+!backend/storage/framework/views/.gitignore
+!backend/storage/logs/.gitignore

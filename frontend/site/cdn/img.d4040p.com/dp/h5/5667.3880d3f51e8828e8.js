@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunkh5_dp=self.webpackChunkh5_dp||[]).push([[5667],{88048(c,s,a){a.d(s,{AppDownloadModule:()=>o});var n=a(35547),_=a(85802);let o=(()=>{class t{static{this.\u0275fac=function(u){return new(u||t)}}static{this.\u0275mod=n.$C({type:t})}static{this.\u0275inj=_.G2t({})}}return t})()}}]);

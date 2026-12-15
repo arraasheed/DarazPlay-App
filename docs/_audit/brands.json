@@ -1,0 +1,133 @@
+{
+  "generatedAt": "2026-12-13T04:24:24.907Z",
+  "required": [
+    "--primary-500",
+    "--secondary-500",
+    "--surface-default",
+    "--background-300",
+    "--background-400",
+    "--background-800",
+    "--on-primary",
+    "--on-secondary",
+    "--on-surface-primary",
+    "--black-100",
+    "--white-100"
+  ],
+  "brands": [
+    {
+      "id": "darazplay",
+      "name": "DarazPlay",
+      "status": "live-capture",
+      "ok": true,
+      "problems": []
+    },
+    {
+      "id": "khelaghor88",
+      "name": "Khelaghor88",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "betvisa",
+      "name": "BetVisa",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "jeetwin",
+      "name": "JeetWin",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "crickex",
+      "name": "Crickex",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "mostplay",
+      "name": "MostPlay",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "jeetbangla",
+      "name": "JeetBangla",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "heybaji",
+      "name": "HeyBaji",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "sbj66",
+      "name": "SBJ66",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "superbaji",
+      "name": "Superbaji",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "kv8",
+      "name": "KV8",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "bdvegas",
+      "name": "BDVegas",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    },
+    {
+      "id": "cpc88",
+      "name": "CPC88",
+      "status": "pending-capture",
+      "ok": false,
+      "problems": [
+        "no palette captured (status: pending-capture)"
+      ]
+    }
+  ]
+}

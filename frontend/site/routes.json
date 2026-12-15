@@ -1,0 +1,26 @@
+[
+  {
+    "route": "/bd/bn/",
+    "slug": "bd_bn"
+  },
+  {
+    "route": "/bd/bn/promotion",
+    "slug": "bd_bn_promotion"
+  },
+  {
+    "route": "/bd/bn/winner-board",
+    "slug": "bd_bn_winner_board"
+  },
+  {
+    "route": "/bd/bn/app-download",
+    "slug": "bd_bn_app_download"
+  },
+  {
+    "route": "/bd/bn/member/wallet/deposit",
+    "slug": "bd_bn_member_wallet_deposit"
+  },
+  {
+    "route": "/bd/bn/member/wallet/withdraw",
+    "slug": "bd_bn_member_wallet_withdraw"
+  }
+]

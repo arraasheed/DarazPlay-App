@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="30px" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-pen</title>
+    <g id="icon-set最新整理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="images/h5/icon-set" transform="translate(-61.000000, -1098.000000)" fill="#000000" fill-rule="nonzero">
+            <g id="icon-pen" transform="translate(61.000000, 1098.000000)">
+                <path d="M27.528786,12 L29.0509425,10.4778512 C30.3163525,9.21268862 30.3163525,7.15390645 29.0509425,5.8885027 L24.1112869,0.94887197 C22.8461179,-0.316290657 20.7873254,-0.316290657 19.5221564,0.94887197 L18,2.47102072 L27.528786,12 Z" id="Path"></path>
+                <polygon id="Path" points="2 19.0055751 17.0055752 4 26 12.9944249 10.9944249 28"></polygon>
+                <path d="M1.34861044,20 L0.0501650805,26.7232828 C-0.123428909,27.6223563 0.159421611,28.5455269 0.807006626,29.1931031 C1.32895829,29.7150478 2.02988485,30 2.753271,30 C2.92709893,30 3.10233055,29.9836234 3.27686036,29.9497005 L10,28.6515066 L1.34861044,20 Z" id="Path"></path>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,169 @@
+{
+  "_CanvasPool-f45be3f1.js": {
+    "file": "assets/CanvasPool-f45be3f1.js",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "_SharedSystems-e2b72c77.js": {
+    "file": "assets/SharedSystems-e2b72c77.js",
+    "imports": [
+      "resources/js/app.js",
+      "_colorToUniform-91101227.js"
+    ]
+  },
+  "_colorToUniform-91101227.js": {
+    "file": "assets/colorToUniform-91101227.js",
+    "imports": [
+      "resources/js/app.js"
+    ]
+  },
+  "_getBatchSamplersUniformGroup-004f90c7.js": {
+    "file": "assets/getBatchSamplersUniformGroup-004f90c7.js",
+    "imports": [
+      "_colorToUniform-91101227.js"
+    ]
+  },
+  "_init-2c604a95.js": {
+    "file": "assets/init-2c604a95.js",
+    "imports": [
+      "resources/js/app.js",
+      "_colorToUniform-91101227.js",
+      "_CanvasPool-f45be3f1.js",
+      "_getBatchSamplersUniformGroup-004f90c7.js"
+    ]
+  },
+  "assets/images/cassino-small.png": {
+    "file": "assets/cassino-small-3b2680a4.png",
+    "src": "assets/images/cassino-small.png"
+  },
+  "assets/images/cassino.png": {
+    "file": "assets/cassino-527189c0.png",
+    "src": "assets/images/cassino.png"
+  },
+  "assets/images/sport-small.png": {
+    "file": "assets/sport-small-5e566ee2.png",
+    "src": "assets/images/sport-small.png"
+  },
+  "assets/images/sport.png": {
+    "file": "assets/sport-a0e04fbf.png",
+    "src": "assets/images/sport.png"
+  },
+  "lang/en.json": {
+    "file": "assets/en-03205005.js",
+    "isDynamicEntry": true,
+    "src": "lang/en.json"
+  },
+  "lang/es.json": {
+    "file": "assets/es-716700b2.js",
+    "isDynamicEntry": true,
+    "src": "lang/es.json"
+  },
+  "lang/php_en.json": {
+    "file": "assets/php_en-e372bb40.js",
+    "isDynamicEntry": true,
+    "src": "lang/php_en.json"
+  },
+  "lang/php_es.json": {
+    "file": "assets/php_es-047a2e64.js",
+    "isDynamicEntry": true,
+    "src": "lang/php_es.json"
+  },
+  "lang/php_pt_BR.json": {
+    "file": "assets/php_pt_BR-7b39052f.js",
+    "isDynamicEntry": true,
+    "src": "lang/php_pt_BR.json"
+  },
+  "lang/php_vendor.json": {
+    "file": "assets/php_vendor-92955918.js",
+    "isDynamicEntry": true,
+    "src": "lang/php_vendor.json"
+  },
+  "lang/pt_BR.json": {
+    "file": "assets/pt_BR-03e3f97b.js",
+    "isDynamicEntry": true,
+    "src": "lang/pt_BR.json"
+  },
+  "node_modules/pixi.js/lib/environment-browser/browserAll.mjs": {
+    "file": "assets/browserAll-88ece858.js",
+    "imports": [
+      "resources/js/app.js",
+      "_init-2c604a95.js",
+      "_colorToUniform-91101227.js",
+      "_CanvasPool-f45be3f1.js",
+      "_getBatchSamplersUniformGroup-004f90c7.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "node_modules/pixi.js/lib/environment-browser/browserAll.mjs"
+  },
+  "node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs": {
+    "file": "assets/webworkerAll-f7c44d8e.js",
+    "imports": [
+      "_init-2c604a95.js",
+      "resources/js/app.js",
+      "_colorToUniform-91101227.js",
+      "_CanvasPool-f45be3f1.js",
+      "_getBatchSamplersUniformGroup-004f90c7.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs"
+  },
+  "node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs": {
+    "file": "assets/WebGLRenderer-a24b5600.js",
+    "imports": [
+      "resources/js/app.js",
+      "_colorToUniform-91101227.js",
+      "_getBatchSamplersUniformGroup-004f90c7.js",
+      "_SharedSystems-e2b72c77.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs"
+  },
+  "node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs": {
+    "file": "assets/WebGPURenderer-6032348d.js",
+    "imports": [
+      "resources/js/app.js",
+      "_colorToUniform-91101227.js",
+      "_SharedSystems-e2b72c77.js",
+      "_CanvasPool-f45be3f1.js"
+    ],
+    "isDynamicEntry": true,
+    "src": "node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs"
+  },
+  "resources/css/app.css": {
+    "file": "assets/app-4ed993c7.js",
+    "isEntry": true,
+    "src": "resources/css/app.css"
+  },
+  "resources/js/app.css": {
+    "file": "assets/app-74775e8f.css",
+    "src": "resources/js/app.css"
+  },
+  "resources/js/app.js": {
+    "assets": [
+      "assets/cassino-527189c0.png",
+      "assets/cassino-small-3b2680a4.png",
+      "assets/sport-a0e04fbf.png",
+      "assets/sport-small-5e566ee2.png"
+    ],
+    "css": [
+      "assets/app-74775e8f.css"
+    ],
+    "dynamicImports": [
+      "node_modules/pixi.js/lib/environment-browser/browserAll.mjs",
+      "node_modules/pixi.js/lib/environment-webworker/webworkerAll.mjs",
+      "node_modules/pixi.js/lib/rendering/renderers/gpu/WebGPURenderer.mjs",
+      "node_modules/pixi.js/lib/rendering/renderers/gl/WebGLRenderer.mjs",
+      "lang/en.json",
+      "lang/es.json",
+      "lang/php_en.json",
+      "lang/php_es.json",
+      "lang/php_pt_BR.json",
+      "lang/php_vendor.json",
+      "lang/pt_BR.json"
+    ],
+    "file": "assets/app-673f4684.js",
+    "isEntry": true,
+    "src": "resources/js/app.js"
+  }
+}

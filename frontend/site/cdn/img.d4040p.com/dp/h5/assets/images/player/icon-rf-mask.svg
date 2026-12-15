@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="81px" height="81px" viewBox="0 0 81 81" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Oval</title>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="80.4205247%" y2="85.5275849%" id="linearGradient-1">
+            <stop stop-color="#A1B6EE" offset="0%"></stop>
+            <stop stop-color="#6481CD" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="推薦好友" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <circle id="Oval" fill="url(#linearGradient-1)" cx="40.5" cy="40.5" r="40.5"></circle>
+    </g>
+</svg>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="30px" viewBox="0 0 30 30" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>icon-check-type03</title>
+    <g id="icon-set最新整理" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="images/h5/icon-set" transform="translate(-165.000000, -86.000000)" fill="#FFFFFF" fill-rule="nonzero">
+            <g id="icon-check-type03" transform="translate(165.000000, 86.000000)">
+                <path d="M15,0 C6.7,0 0,6.7 0,15 C0,23.3 6.7,30 15,30 C23.3,30 30,23.3 30,15 C30,6.7 23.3,0 15,0 Z M24.4,11.8 L13.3,22.9 C12.9,23.3 12.3,23.3 11.9,22.9 L5.6,16.6 C5.2,16.2 5.2,15.6 5.6,15.2 L7,13.9 C7.2,13.7 7.4,13.6 7.7,13.6 C8,13.6 8.2,13.7 8.4,13.9 L12.6,18.1 L21.7,9 C21.9,8.8 22.1,8.7 22.4,8.7 C22.7,8.7 22.9,8.8 23.1,9 L24.5,10.4 C24.8,10.8 24.8,11.4 24.4,11.8 Z" id="Shape" fill-opacity="0.3"></path>
+                <path d="M24.4,11.8 L13.3,22.9 C12.9,23.3 12.3,23.3 11.9,22.9 L5.6,16.6 C5.2,16.2 5.2,15.6 5.6,15.2 L7,13.9 C7.2,13.7 7.4,13.6 7.7,13.6 C8,13.6 8.2,13.7 8.4,13.9 L12.6,18.1 L21.7,9 C21.9,8.8 22.1,8.7 22.4,8.7 C22.7,8.7 22.9,8.8 23.1,9 L24.5,10.4 C24.8,10.8 24.8,11.4 24.4,11.8 Z" id="Path" fill-opacity="0.7"></path>
+            </g>
+        </g>
+    </g>
+</svg>

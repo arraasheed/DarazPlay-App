@@ -1,0 +1,11 @@
+Backend_Panel_Saparate — backend-only copy of viperpro (copied, originals untouched)
+source: D:/ALL_OLD_FILE__HEER/TODAY LARAGON BACKUP/laragon/www/viperpro
+generated: 2026-12-13T20:03:27.854Z
+
+INCLUDED: app, bootstrap, config, database, lang, routes, tests, stubs, artisan, composer.json, composer.lock, generate_game_url.php, phpunit.xml, .env.example, public/index.php, public/.htaccess, resources/views/filament, resources/views/emails
+EXCLUDED (frontend/regenerable): resources/js, resources/css, resources/views (non-filament/non-emails), public/* (built assets/uploads), vendor/, node_modules/, assets/, sql/, .env, patch_bundle.py, test1.txt, test2.txt, package.json, vite.config.js, tailwind.config.js, postcss.config.js, jsconfig.json, vite-module-loader.js, Backend_Panel_Saparate (this dest)
+missing: none
+secrets redacted in .env.example copy: 3
+total files in this folder: 1627
+
+Run: composer install (restores vendor/). Frontend is separate (Angular 21).

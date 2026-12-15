@@ -1,0 +1,33 @@
+{
+  "bn.json": {
+    "bytes": 209871,
+    "keys": 2330,
+    "sample": [
+      "merged-i18n-json",
+      "error.api.vip_point_convert.minimum_redemption",
+      "error.validation_v3.form_group.pattern_cannot_contain",
+      "error.validation_v3.form_group.pattern_full_name",
+      "error.validation_v3.form_group.pattern_userid",
+      "error.validation.form_group.account_number_existed",
+      "error.validation.form_group.captcha",
+      "error.validation.form_group.email_max_length",
+      "error.validation.form_group.equals_captcha",
+      "error.validation.form_group.equals_field",
+      "error.validation.form_group.equals_field_password",
+      "error.validation.form_group.full_legal_name_cannot_contain_numbers",
+      "error.validation.form_group.max_length",
+      "error.validation.form_group.max_length_email",
+      "error.validation.form_group.max_length_full_name",
+      "error.validation.form_group.max_length_password",
+      "error.validation.form_group.max_length_phone_number",
+      "error.validation.form_group.max_length_user_id",
+      "error.validation.form_group.max_value",
+      "error.validation.form_group.min_length",
+      "error.validation.form_group.min_length_email",
+      "error.validation.form_group.min_length_full_name",
+      "error.validation.form_group.min_length_password",
+      "error.validation.form_group.min_length_phone_number",
+      "error.validation.form_group.min_length_user_id"
+    ]
+  }
+}

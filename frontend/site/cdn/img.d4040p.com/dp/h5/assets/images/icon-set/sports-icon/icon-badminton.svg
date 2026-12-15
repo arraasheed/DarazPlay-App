@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>provider/icon/badminton</title>
+    <defs>
+        <path d="M8.67772366,10.0892538 C8.77244154,10.0892538 8.86676193,10.107711 8.95801591,10.1441845 L10.3429526,10.7252822 L14.4555713,25.4813182 L12.6681404,25.4813182 L8.03860509,10.9401016 C7.9671124,10.7316734 7.9956754,10.5282038 8.11799094,10.363632 C8.2456443,10.1918426 8.45489814,10.0892538 8.67772366,10.0892538 Z M14.3753166,9.00025344 C14.4733848,9.00025344 14.5780969,9.02289791 14.6866136,9.06763587 L17.3944775,10.3258085 L17.3944775,25.4433294 L15.7176076,25.4433294 L11.5537118,10.5671291 L14.0602718,9.09286985 C14.1553872,9.03143779 14.2613485,9.00025344 14.3753166,9.00025344 Z M21.608299,9 C21.7309552,9 21.8453208,9.03201079 21.9390733,9.0926715 L24.4459741,10.5670409 L20.3209194,25.4814228 L18.6049244,25.4814228 L18.6049244,10.3255551 L21.3161386,9.06589484 C21.4059162,9.02236898 21.5060286,9 21.608299,9 Z M27.3220757,10.0896284 C27.5449581,10.0896284 27.7541551,10.1922172 27.8817517,10.3640066 C28.0040672,10.5286335 28.0325734,10.7321031 27.9622165,10.9370052 L23.3317726,25.4816928 L21.5442849,25.4816928 L25.6566764,10.7253263 L27.026849,10.1505646 L27.0418403,10.1445592 C27.1330943,10.1081407 27.2274147,10.0896284 27.3220757,10.0896284 Z M18.0000814,34 C15.1283352,34 12.7920175,31.7330743 12.7920175,28.9466483 L12.7920175,28.6899009 L23.2081453,28.6901213 L23.2081453,28.9468687 C23.2081453,31.7331294 20.8717709,34 18.0000814,34 M12.7920516,27.5149783 L23.2479291,27.5149783 L23.2479291,26.6177396 L12.7920516,26.6177396 L12.7920516,27.5149783 Z" id="path-1"></path>
+        <filter x="-20.0%" y="-8.0%" width="140.0%" height="132.0%" filterUnits="objectBoundingBox" id="filter-2">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="1" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.0996264478 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <filter x="-12.5%" y="-2.0%" width="125.0%" height="120.0%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="1" in="SourceAlpha" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1  0 0 0 0.5 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="provider/icon/badminton" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Combined-Shape" transform="translate(18.000000, 21.500000) rotate(-315.000000) translate(-18.000000, -21.500000) ">
+            <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+            <use fill="#222222" fill-rule="evenodd" xlink:href="#path-1"></use>
+            <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-1"></use>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="43px" height="43px" viewBox="0 0 43 43" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>ll4</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#D0D6DF" offset="0%"></stop>
+            <stop stop-color="#ACB2BB" offset="100%"></stop>
+        </linearGradient>
+        <circle id="path-2" cx="17.5" cy="17.5" r="17.5"></circle>
+        <filter x="-20.0%" y="-14.3%" width="140.0%" height="140.0%" filterUnits="objectBoundingBox" id="filter-3">
+            <feOffset dx="0" dy="2" in="SourceAlpha" result="shadowOffsetOuter1"></feOffset>
+            <feGaussianBlur stdDeviation="2" in="shadowOffsetOuter1" result="shadowBlurOuter1"></feGaussianBlur>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.207249781 0" type="matrix" in="shadowBlurOuter1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#DAE4F2" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="ll4" transform="translate(4.000000, 2.000000)">
+            <g id="Oval">
+                <use fill="black" fill-opacity="1" filter="url(#filter-3)" xlink:href="#path-2"></use>
+                <use fill="url(#linearGradient-1)" fill-rule="evenodd" xlink:href="#path-2"></use>
+            </g>
+            <g id="Group-7" transform="translate(7.000000, 8.000000)" fill="url(#linearGradient-4)">
+                <path d="M10.5090192,11.011 L15.1020962,18.9654231 L5.91594231,18.9654231 L10.5090192,11.011 Z M9.1875,10.2459808 L4.59442308,18.20175 L-8.8817842e-16,10.2486731 L-8.8817842e-16,10.2459808 L9.1875,10.2459808 Z M21.0181731,10.2459808 L16.42375,18.20175 L11.8306731,10.2459808 L21.0181731,10.2459808 Z M4.59428846,0.763807692 L9.18601923,8.71823077 L0.00121153846,8.71823077 L4.59428846,0.763807692 Z M16.4236154,0.762461538 L21.0180385,8.71823077 L11.8318846,8.71823077 L16.4236154,0.762461538 Z M15.1022308,8.43769499e-15 L10.5091538,7.95576923 L5.91473077,8.43769499e-15 L15.1022308,8.43769499e-15 Z" id="Combined-Shape"></path>
+            </g>
+        </g>
+    </g>
+</svg>
