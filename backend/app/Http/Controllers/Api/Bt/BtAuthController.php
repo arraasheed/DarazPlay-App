@@ -48,7 +48,7 @@ class BtAuthController extends Controller
     public function register(Request $request): JsonResponse
     {
         $ctx = BtLang::fromRequest($request);
-        $name = trim((string) ($request->input('userName') ?? $request->input('username') ?? $request->input('name') ?? ''));
+        $name = trim((string) ($request->input('userId') ?? $request->input('userName') ?? $request->input('username') ?? $request->input('name') ?? ''));
         $password = (string) ($request->input('password') ?? '');
         $email = trim((string) ($request->input('email') ?? ''));
         $callingCode = preg_replace('/\D+/', '', (string) ($request->input('callingCode') ?? '880'));
