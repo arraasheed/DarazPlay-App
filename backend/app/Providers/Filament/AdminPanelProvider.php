@@ -26,6 +26,7 @@ use App\Filament\Admin\Resources\VipResource;
 use App\Filament\Admin\Resources\WalletResource;
 use App\Filament\Admin\Resources\WithdrawalResource;
 use App\Http\Middleware\CheckAdmin;
+use App\Http\Middleware\SetDefaultLanguage;
 use App\Livewire\AdminWidgets;
 use App\Livewire\WalletOverview;
 use Filament\Http\Middleware\Authenticate;
@@ -94,7 +95,7 @@ class AdminPanelProvider extends PanelProvider
                         ])
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Modulos')
+                        NavigationGroup::make(fn (): string => __('base.nav_modules'))
                             ->items([
                                 ...MissionResource::getNavigationItems(),
                                 ...VipResource::getNavigationItems(),
@@ -103,7 +104,7 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Meus Jogos')
+                        NavigationGroup::make(fn (): string => __('base.nav_my_games'))
                             ->items([
                                 ...CategoryResource::getNavigationItems(),
                                 ...ProviderResource::getNavigationItems(),
@@ -113,25 +114,25 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Pagamentos')
+                        NavigationGroup::make(fn (): string => __('base.nav_payments'))
                             ->items([
                                 NavigationItem::make('games-key')
                                     ->icon('heroicon-o-cog-6-tooth')
-                                    ->label(fn (): string => 'Chaves dos Jogos')
+                                    ->label(fn (): string => __('base.nav_games_keys'))
                                     ->url(fn (): string => GamesKeyPage::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.games-key-page'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
 
                                 NavigationItem::make('gateway')
                                     ->icon('heroicon-o-cog-6-tooth')
-                                    ->label(fn (): string => 'Gateway de Pagamentos')
+                                    ->label(fn (): string => __('base.nav_payment_gateway'))
                                     ->url(fn (): string => GatewayPage::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.gateway-page'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
 
                                 NavigationItem::make('digitopay-pagamentos')
                                     ->icon('heroicon-o-currency-dollar')
-                                    ->label(fn (): string => 'Histórico de Pagamentos')
+                                    ->label(fn (): string => __('base.nav_payment_history'))
                                     ->url(fn (): string => DigitoPayPaymentPage::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.digitopay-payment-page'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
@@ -139,12 +140,12 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Afiliados')
+                        NavigationGroup::make(fn (): string => __('base.nav_affiliates'))
                             ->items([
 
                                 NavigationItem::make('withdraw_affiliates')
                                     ->icon('heroicon-o-banknotes')
-                                    ->label(fn (): string => 'Saques de Afiliados')
+                                    ->label(fn (): string => __('base.nav_affiliate_withdrawals'))
                                     ->url(fn (): string => AffiliateWithdrawResource::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.admin.resources.sub-affiliates.index'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
@@ -152,13 +153,13 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Customização')
+                        NavigationGroup::make(fn (): string => __('base.nav_customization'))
                             ->items([
                                 ...BannerResource::getNavigationItems(),
 
                                 NavigationItem::make('custom-layout')
                                     ->icon('heroicon-o-paint-brush')
-                                    ->label(fn (): string => 'Customização')
+                                    ->label(fn (): string => __('base.nav_layout_customization'))
                                     ->url(fn (): string => LayoutCssCustom::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.layout-css-custom'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin'))
@@ -166,23 +167,23 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Definições')
+                        NavigationGroup::make(fn (): string => __('base.nav_settings_group'))
                             ->items([
                                 NavigationItem::make('settings')
                                     ->icon('heroicon-o-cog-6-tooth')
-                                    ->label(fn (): string => 'Configurações')
+                                    ->label(fn (): string => __('base.nav_site_settings'))
                                     ->url(fn (): string => SettingResource::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.settings'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
                                 NavigationItem::make('setting-spin')
                                     ->icon('heroicon-o-cog-6-tooth')
-                                    ->label(fn (): string => 'Definições do Spin')
+                                    ->label(fn (): string => __('base.nav_spin_settings'))
                                     ->url(fn (): string => SettingSpin::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.setting-spin'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
                                 NavigationItem::make('setting-mail')
                                     ->icon('heroicon-o-cog-6-tooth')
-                                    ->label(fn (): string => 'Definições de Email')
+                                    ->label(fn (): string => __('base.nav_email_settings'))
                                     ->url(fn (): string => SettingMailPage::getUrl())
                                     ->isActiveWhen(fn () => request()->routeIs('filament.pages.setting-mail-page'))
                                     ->visible(fn(): bool => auth()->user()->hasRole('admin')),
@@ -190,7 +191,7 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     auth()->user()->hasRole('admin') ?
-                        NavigationGroup::make('Usuários')
+                        NavigationGroup::make(fn (): string => __('base.nav_users'))
                             ->items([
                                 ...UserResource::getNavigationItems(),
                                 ...WalletResource::getNavigationItems(),
@@ -200,16 +201,16 @@ class AdminPanelProvider extends PanelProvider
                         : NavigationGroup::make()
                     ,
                     NavigationGroup::make('maintenance')
-                        ->label('Manutenção')
+                        ->label(fn (): string => __('base.nav_maintenance'))
                         ->items([
                             NavigationItem::make('advanced_page')
                                 ->icon('heroicon-o-banknotes')
-                                ->label(fn (): string => 'Opções Avançada')
+                                ->label(fn (): string => __('base.nav_advanced_options'))
                                 ->url(fn (): string => AdvancedPage::getUrl())
                                 ->isActiveWhen(fn () => request()->routeIs('filament.admin.resources.sub-affiliates.index'))
                                 ->visible(fn(): bool => auth()->user()->hasRole('admin')),
 
-                            NavigationItem::make('Limpar o cache')
+                            NavigationItem::make(fn (): string => __('base.nav_clear_cache'))
                                 ->url(url('/clear'), shouldOpenInNewTab: false)
                                 ->icon('heroicon-o-trash')
                         ])
@@ -220,6 +221,7 @@ class AdminPanelProvider extends PanelProvider
                 EncryptCookies::class,
                 AddQueuedCookiesToResponse::class,
                 StartSession::class,
+                SetDefaultLanguage::class,
                 AuthenticateSession::class,
                 ShareErrorsFromSession::class,
                 VerifyCsrfToken::class,

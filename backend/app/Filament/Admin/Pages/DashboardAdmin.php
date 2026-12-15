@@ -65,7 +65,7 @@ class DashboardAdmin extends \Filament\Pages\Dashboard
     {
         return [
             FilterAction::make()
-                ->label('Filtro')
+                ->label(__('base.filter_label'))
                 ->form([
                     DatePicker::make('startDate')->label('Data Incial'),
                     DatePicker::make('endDate')->label('Data Final'),

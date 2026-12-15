@@ -14,7 +14,12 @@ use Illuminate\Database\Eloquent\Builder;
 class ReportsTableWidget extends BaseWidget
 {
 
-    protected static ?string $heading = 'Relatórios';
+    protected static ?string $heading = null;
+
+    public function getHeading(): string
+    {
+        return __('base.widget_reports');
+    }
 
     protected static ?int $navigationSort = -1;
 
@@ -34,13 +39,13 @@ class ReportsTableWidget extends BaseWidget
             ->defaultSort('created_at', 'desc')
             ->columns([
                 Tables\Columns\TextColumn::make('user.name')
-                    ->label('Usuário')
+                    ->label(__('base.col_user'))
                     ->searchable(),
                 Tables\Columns\TextColumn::make('page_action')
-                    ->label('Ações')
+                    ->label(__('base.col_actions'))
                     ->searchable(),
                 Tables\Columns\TextColumn::make('description')
-                    ->label('Descrição')
+                    ->label(__('base.col_description'))
                     ->searchable(),
                 Tables\Columns\TextColumn::make('page_url')
                     ->label('URL')
@@ -53,8 +58,8 @@ class ReportsTableWidget extends BaseWidget
             ->filters([
                 Filter::make('created_at')
                     ->form([
-                        DatePicker::make('created_from')->label('Data Inicial'),
-                        DatePicker::make('created_until')->label('Data Final'),
+                        DatePicker::make('created_from')->label(__('base.filter_start_date')),
+                        DatePicker::make('created_until')->label(__('base.filter_end_date')),
                     ])
                     ->query(function (Builder $query, array $data): Builder {
                         return $query

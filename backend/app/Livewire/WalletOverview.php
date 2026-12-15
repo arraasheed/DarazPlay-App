@@ -52,16 +52,16 @@ class WalletOverview extends BaseWidget
 
 
         return [
-            Stat::make('Depositos', \Helper::amountFormatDecimal($sumDepositMonth))
-                ->description('Total de Depositos')
+            Stat::make(__('base.stat_deposits'), \Helper::amountFormatDecimal($sumDepositMonth))
+                ->description(__('base.stat_total_deposits'))
                 ->descriptionIcon('heroicon-m-arrow-trending-up')
                 ->color('success'),
-            Stat::make('Saques', \Helper::amountFormatDecimal($sumWithdrawalMonth))
-                ->description('Total de saques')
+            Stat::make(__('base.stat_withdrawals'), \Helper::amountFormatDecimal($sumWithdrawalMonth))
+                ->description(__('base.stat_total_withdrawals'))
                 ->descriptionIcon('heroicon-m-arrow-trending-down')
                 ->color('danger'),
             Stat::make('Revshare', \Helper::amountFormatDecimal($revshare))
-                ->description('Ganhos da Plataforma')
+                ->description(__('base.stat_platform_winnings'))
                 ->descriptionIcon('heroicon-m-arrow-trending-up')
                 ->color('success'),
         ];
