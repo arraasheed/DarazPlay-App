@@ -97,6 +97,13 @@ Route::prefix('bt/v1')
     ->group(function ()
     {
         include_once(__DIR__ . '/groups/api/bt/v1.php');
+        include_once(__DIR__ . '/groups/api/bt/v1_auth.php');
+    });
+
+Route::prefix('bt/v2_1')
+    ->group(function ()
+    {
+        include_once(__DIR__ . '/groups/api/bt/v2_1.php');
     });
 
 // LANDING SPIN

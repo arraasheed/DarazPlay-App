@@ -351,13 +351,12 @@ function serveGateway(res, pathname) {
   return true;
 }
 
-function serveApi(req, res, pathname) {
+function serveApi(req, res, pathname, preBody) {
   const clean = pathname.replace(/\/+$/, '');
   const method = (req.method || 'GET').toUpperCase();
 
   let body = '';
-  req.on('data', (c) => { body += c; if (body.length > 200000) req.destroy(); });
-  req.on('end', () => {
+  const handle = () => {
     if (serveAuthSpecial(req, res, clean, method, body)) return;
     const isAuth = !!req.headers.authorization
       || /[?&]isLogin=true(?:&|$)/.test(req.url || '')
@@ -437,6 +436,33 @@ function serveApi(req, res, pathname) {
        envelope (data null) so guarded pages render their empty states */
     fs.appendFileSync(MISS_LOG, method + ' ' + (req.url || clean) + (body ? ' BODY ' + body.slice(0, 2000) : '') + '\n');
     sendText(res, 200, okEnvelope(null), 'application/json; charset=utf-8');
+  };
+  if (preBody != null) { body = preBody; return handle(); }
+  req.on('data', (c) => { body += c; if (body.length > 200000) req.destroy(); });
+  req.on('end', handle);
+}
+
+/* Integration mode (step 3+): BT_BACKEND_URL=http://127.0.0.1:8002 makes
+   /api/* proxy-first to Laravel; fixture layer is fallback on 404/error,
+   and the demo seed is disabled (real guest -> real signup/login). */
+const BT_BACKEND = process.env.BT_BACKEND_URL || '';
+function proxyBt(req, res, pathname) {
+  let body = '';
+  req.on('data', (c) => { body += c; if (body.length > 200000) req.destroy(); });
+  req.on('end', async () => {
+    try {
+      const headers = { 'Content-Type': req.headers['content-type'] || 'application/json' };
+      if (req.headers.authorization) headers.Authorization = req.headers.authorization;
+      const upstream = await fetch(BT_BACKEND.replace(/\/+$/, '') + req.url, {
+        method: req.method, headers, body: body || undefined
+      });
+      const text = await upstream.text();
+      if (upstream.status === 404 || upstream.status === 405 || (upstream.status >= 500 && text.trimStart().startsWith('<'))) return serveApi(req, res, pathname, body);
+      res.writeHead(upstream.status, { 'Content-Type': upstream.headers.get('content-type') || 'application/json; charset=utf-8', 'Access-Control-Allow-Origin': '*' });
+      res.end(text);
+    } catch (e) {
+      return serveApi(req, res, pathname, body);
+    }
   });
 }
 
@@ -448,7 +474,7 @@ function serveApi(req, res, pathname) {
 function sendShell(res, file) {
   fs.readFile(file, 'utf8', (err, text) => {
     if (err) return sendText(res, 404, '404 — ' + file);
-    const seed = '<script>try{if(location.search.indexOf("guest=1")<0&&localStorage.getItem("accessToken")===null){localStorage.setItem("accessToken","' + demoAccessToken() + '");localStorage.setItem("refreshToken","' + demoRefreshToken() + '");localStorage.setItem("accessTokenExp","' + (Math.floor(Date.now() / 1000) + 20 * 86400) + '");}}catch(e){}</script>';
+    const seed = BT_BACKEND ? '' : '<script>try{if(location.search.indexOf("guest=1")<0&&localStorage.getItem("accessToken")===null){localStorage.setItem("accessToken","' + demoAccessToken() + '");localStorage.setItem("refreshToken","' + demoRefreshToken() + '");localStorage.setItem("accessTokenExp","' + (Math.floor(Date.now() / 1000) + 20 * 86400) + '");}}catch(e){}</script>';
     const body = text.replace(/(<head[^>]*>)/i, '$1' + seed);
     res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache', 'Access-Control-Allow-Origin': '*' });
     res.end(body === text ? seed + body : body);
@@ -497,7 +523,7 @@ const server = http.createServer((req, res) => {
     return sendText(res, 404, '404 — ' + pathname);
   }
 
-  if (pathname.startsWith('/api/')) return serveApi(req, res, pathname);
+  if (pathname.startsWith('/api/')) return BT_BACKEND ? proxyBt(req, res, pathname) : serveApi(req, res, pathname);
 
   if (pathname.startsWith('/cdn/')) {
     const f = inside(CDN, pathname.slice(5));
