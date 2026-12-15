@@ -92,6 +92,13 @@ Route::prefix('settings')
         include_once(__DIR__ . '/groups/api/settings/bonus.php');
     });
 
+// DarazPlay bt/v1 adapter (integration)
+Route::prefix('bt/v1')
+    ->group(function ()
+    {
+        include_once(__DIR__ . '/groups/api/bt/v1.php');
+    });
+
 // LANDING SPIN
 Route::prefix('spin')
     ->group(function ()
