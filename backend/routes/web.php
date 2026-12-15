@@ -39,6 +39,18 @@ include_once(__DIR__ . '/groups/gateways/sharkpay.php');
 /// SOCIAL
 include_once(__DIR__ . '/groups/auth/social.php');
 
+// Panel language switcher (avatar user menu)
+Route::get('/set-panel-language/{locale}', function (string $locale) {
+    if (!in_array($locale, ['en', 'bn', 'es', 'pt_BR'], true)) {
+        abort(404);
+    }
+    if (!auth()->check()) {
+        return redirect('/admin/login');
+    }
+    auth()->user()->forceFill(['language' => $locale])->save();
+    return redirect()->back();
+})->name('panel.language');
+
 Route::any('/vgames/{token}/{action}', [\App\Http\Controllers\Api\Games\GameController::class, 'sourceProvider']);
 
 // APP

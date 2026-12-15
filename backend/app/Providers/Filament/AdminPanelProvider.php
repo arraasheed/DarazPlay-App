@@ -32,6 +32,7 @@ use App\Livewire\WalletOverview;
 use Filament\Http\Middleware\Authenticate;
 use Filament\Http\Middleware\DisableBladeIconComponents;
 use Filament\Http\Middleware\DispatchServingFilamentEvent;
+use Filament\Navigation\MenuItem;
 use Filament\Navigation\NavigationBuilder;
 use Filament\Navigation\NavigationGroup;
 use Filament\Navigation\NavigationItem;
@@ -232,6 +233,10 @@ class AdminPanelProvider extends PanelProvider
             ->authMiddleware([
                 Authenticate::class,
                 CheckAdmin::class,
+            ])
+            ->userMenuItems([
+                MenuItem::make()->label('English')->icon('heroicon-o-language')->url(fn (): string => route('panel.language', 'en')),
+                MenuItem::make()->label('বাংলা')->icon('heroicon-o-language')->url(fn (): string => route('panel.language', 'bn')),
             ])
             ->plugin(FilamentSpatieRolesPermissionsPlugin::make())
             ;
