@@ -35,7 +35,7 @@
 - getSiteSetting, banner/slider, promotions, vendor/game list (per-category, fixture থেকে seed)
 - সব content EN+BN দুই title-সহ
 
-**Gate:** Home page-এর সব data Laravel থেকে আসে, চেহারা fixture-demo-র মতোই
+**Gate:** Home page-এর সব data Laravel থেকে আসে, চেহারা fixture-demo-র মতোই ✅ সম্পন্ন (doc 44)
 
 ## ধাপ ৫ — Wallet
 - Balance, deposit order create (gateway stub page + amount), withdraw settings/request, transaction records

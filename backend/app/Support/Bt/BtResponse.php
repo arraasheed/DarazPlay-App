@@ -11,6 +11,27 @@ use Illuminate\Http\JsonResponse;
  */
 class BtResponse
 {
+    /** Repoint captured CDN image hosts at the configured CDN base (default: local mirror path). */
+    public static function rewriteCdn(mixed $data): mixed
+    {
+        $base = rtrim((string) env('BT_CDN_BASE', '/cdn/img.d4040p.com'), '/');
+        if (is_string($data)) {
+            return str_replace(['https://img.d4040p.com', 'http://img.d4040p.com'], $base, $data);
+        }
+        if (is_array($data)) {
+            $out = [];
+            foreach ($data as $k => $v) {
+                if ($k === 'turnstileSiteKey' && is_string($v)) {
+                    $out[$k] = (string) env('BT_TURNSTILE_SITE_KEY', $v);
+                } else {
+                    $out[$k] = self::rewriteCdn($v);
+                }
+            }
+            return $out;
+        }
+        return $data;
+    }
+
     public static function success(mixed $data, string $locale = 'en'): JsonResponse
     {
         return response()->json([
