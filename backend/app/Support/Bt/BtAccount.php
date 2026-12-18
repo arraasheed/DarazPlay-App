@@ -2,6 +2,7 @@
 
 namespace App\Support\Bt;
 
+use App\Models\BtInboxMessage;
 use App\Models\User;
 use Illuminate\Support\Str;
 
@@ -65,7 +66,7 @@ class BtAccount
             'approvedOrdersExist' => false,
             'hasClaimableRealTimeBonus' => false,
             'isShowReferralBalanceTransfer' => false,
-            'unreadMessageCount' => 0,
+            'unreadMessageCount' => self::unreadCount($user),
             'isAvailableClaimRafCommission' => false,
             'allowReferralCommission' => true,
             'callingCode' => '880',
@@ -91,6 +92,19 @@ class BtAccount
             return $code;
         }
         return (string) $user->inviter_code;
+    }
+
+    private static function unreadCount(User $user): int
+    {
+        try {
+            $readIds = \Illuminate\Support\Facades\DB::table('bt_inbox_reads')
+                ->where('user_id', $user->id)
+                ->where(fn ($q) => $q->where('is_read', true)->orWhere('is_deleted', true))
+                ->pluck('inbox_id');
+            return (int) BtInboxMessage::whereNotIn('inbox_id', $readIds->all() ?: [0])->count();
+        } catch (\Throwable $e) {
+            return 0;
+        }
     }
 
     private static function vipName(int $level): string

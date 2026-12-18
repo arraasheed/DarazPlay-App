@@ -37,3 +37,5 @@ Route::match(['GET', 'POST'], '/provider/getVendors', [BtProviderController::cla
 Route::match(['GET', 'POST'], '/provider/getGameListByCategory', [BtProviderController::class, 'getGameListByCategory'])->name('bt.provider.getGameListByCategory');
 Route::match(['GET', 'POST'], '/provider/getGameListByKeyWord', [BtProviderController::class, 'getGameListByKeyWord'])->name('bt.provider.getGameListByKeyWord');
 Route::match(['GET', 'POST'], '/provider/getJackpotInfo', [BtProviderController::class, 'getJackpotInfo'])->name('bt.provider.getJackpotInfo');
+Route::match(['GET', 'POST'], '/provider/getGameUrl', [BtProviderController::class, 'getGameUrl'])->name('bt.provider.getGameUrl');
+Route::match(['GET', 'POST'], '/provider/getTrailGameUrl', [BtProviderController::class, 'getGameUrl'])->name('bt.provider.getTrailGameUrl');

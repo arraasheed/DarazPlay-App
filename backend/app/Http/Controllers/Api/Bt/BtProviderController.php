@@ -149,6 +149,41 @@ class BtProviderController extends Controller
         ]), $ctx['locale']);
     }
 
+    /** Step 7 stub: real provider launch needs vendor keys (step 9). */
+    public function getGameUrl(Request $request): JsonResponse
+    {
+        $ctx = BtLang::fromRequest($request);
+        $gameCode = (string) $request->input('gameCode', '');
+        $vendorCode = (string) $request->input('vendorCode', '');
+        $game = BtGame::where('game_code', $gameCode)
+            ->when($vendorCode !== '', fn ($q) => $q->where('vendor_code', $vendorCode))
+            ->first();
+        $gameName = $game?->game_name_en ?? $gameCode;
+        $params = http_build_query([
+            'gameCode' => $gameCode,
+            'vendorCode' => $vendorCode,
+            'gameName' => $gameName,
+            'lang' => $ctx['locale'],
+        ]);
+
+        return BtResponse::success([
+            'gameUrl' => '/bt-game-stub/index.html?' . $params,
+            'userRealIP' => $request->ip(),
+        ], $ctx['locale']);
+    }
+
+    /** JeetBuzz wv/v1 adapter: GET getGameListByGameFilter -> category list logic. */
+    public function getGameListByGameFilter(Request $request): JsonResponse
+    {
+        $filterIds = (string) $request->input('gameCategoryFilterIds', '');
+        $checkbox = $filterIds === '' ? [] : [[$filterIds]];
+        $merged = array_merge($request->all(), [
+            'checkboxGameCategory' => $filterIds === '' ? [] : explode(',', $filterIds),
+        ]);
+        $adapted = Request::create($request->fullUrl(), 'POST', $merged);
+        return $this->getGameListByCategory($adapted);
+    }
+
     public function getGameListByKeyWord(Request $request): JsonResponse
     {
         $ctx = BtLang::fromRequest($request);

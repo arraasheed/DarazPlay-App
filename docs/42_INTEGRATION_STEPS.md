@@ -45,12 +45,12 @@
 ## ধাপ ৬ — Member Pages
 - Inbox, bonus, VIP, referral, missions/records — endpoint + page render
 
-**Gate:** প্রতিটা member page real/seeded data-তে render হয়
+**Gate:** প্রতিটা member page real/seeded data-তে render হয় ✅ সম্পন্ন (doc 45)
 
 ## ধাপ ৭ — Game Launch (প্রথমে stub)
 - getGameUrl endpoint; provider key ছাড়া placeholder launch
 
-**Gate:** গেমে ক্লিক করলে launch page খোলে
+**Gate:** গেমে ক্লিক করলে launch page খোলে ✅ সম্পন্ন (stub, doc 45)
 
 ## ধাপ ৮ — Real Payment Gateway
 - AutoPay/TunePay merchant credentials (ব্যবহারকারীর কাছ থেকে), callback/TrxID verification

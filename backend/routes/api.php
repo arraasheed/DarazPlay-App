@@ -98,12 +98,19 @@ Route::prefix('bt/v1')
     {
         include_once(__DIR__ . '/groups/api/bt/v1.php');
         include_once(__DIR__ . '/groups/api/bt/v1_auth.php');
+        include_once(__DIR__ . '/groups/api/bt/v1_member.php');
     });
 
 Route::prefix('bt/v2_1')
     ->group(function ()
     {
         include_once(__DIR__ . '/groups/api/bt/v2_1.php');
+    });
+
+Route::prefix('wv/v1')
+    ->group(function ()
+    {
+        include_once(__DIR__ . '/groups/api/bt/wv_v1.php');
     });
 
 // LANDING SPIN

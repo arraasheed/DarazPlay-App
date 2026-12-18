@@ -523,6 +523,24 @@ const server = http.createServer((req, res) => {
     return sendText(res, 404, '404 — ' + pathname);
   }
 
+  /* step-7 game-launch stub: backend getGameUrl points here until real
+     provider keys are wired (step 9) */
+  if (pathname.startsWith('/bt-game-stub/')) {
+    const q = new URLSearchParams((req.url || '').split('?')[1] || '');
+    const esc = (s) => String(s || '').replace(/[<>&"']/g, '');
+    const name = esc(q.get('gameName') || q.get('gameCode') || 'Game');
+    const vendor = esc(q.get('vendorCode') || '');
+    const code = esc(q.get('gameCode') || '');
+    const bn = q.get('lang') === 'bn';
+    const html = '<!DOCTYPE html><html lang="' + (bn ? 'bn' : 'en') + '"><head><meta charset="utf-8"><title>' + name + '</title>' +
+      '<style>body{margin:0;font-family:sans-serif;background:#111827;color:#e5e7eb;display:flex;align-items:center;justify-content:center;min-height:100vh;text-align:center}h1{font-size:28px;margin:0 0 8px}p{color:#9ca3af;margin:4px 0}.box{max-width:560px;padding:24px}</style></head><body><div class="box">' +
+      '<h1>' + name + '</h1><p>' + vendor + ' · ' + code + '</p>' +
+      '<p>' + (bn ? 'এটি একটি ডেমো গেম লঞ্চ স্টাব — আসল গেম প্রোভাইডার কী যুক্ত হলে এখানে আসল গেম খুলবে।' : 'Demo game-launch stub — the real game opens here once provider keys are wired.') + '</p>' +
+      '</div></body></html>';
+    res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache', 'Access-Control-Allow-Origin': '*' });
+    return res.end(html);
+  }
+
   if (pathname.startsWith('/api/')) return BT_BACKEND ? proxyBt(req, res, pathname) : serveApi(req, res, pathname);
 
   if (pathname.startsWith('/cdn/')) {
